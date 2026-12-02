@@ -59,7 +59,7 @@ document.addEventListener('click', function(e){
   "inLanguage": "pt-BR",
   "offers": {
     "@type": "Offer",
-    "price": "197.00",
+    "price": "97.00",
     "priceCurrency": "BRL",
     "availability": "https://schema.org/InStock",
     "url": "https://pay.kiwify.com.br/ZE4HuLC"
@@ -285,7 +285,7 @@ details .r{padding:0 0 22px;font-size:16px}
       <h1 id="h-hero">Você não precisa de uma vida perfeita para passar em concurso.</h1>
       <p class="sub">8 aulas curtas, com exercício prático em cada uma, para estudar com constância, sem culpa e dentro da sua rotina real.</p>
       <a class="btn grande js-checkout" data-position="hero" href="#oferta">Quero começar agora</a>
-      <p class="micro">R$ 197,00 · Pagamento seguro pela Kiwify</p>
+      <p class="micro">R$ 97,00 · Pagamento seguro pela Kiwify</p>
     </div>
     <div>
       <div class="video" data-video="2Vl8npoCLXo">
@@ -469,14 +469,14 @@ details .r{padding:0 0 22px;font-size:16px}
 <section class="bg-marrom center" id="oferta" aria-labelledby="h-oferta">
   <svg class="marca" style="top:10px;right:-20px;width:220px;opacity:.16" aria-hidden="true"><use href="#la-xicara"/></svg>
   <div class="container narrow">
-    <h2 id="h-oferta">Tudo isso por R$ 197,00.</h2>
+    <h2 id="h-oferta">Tudo isso por R$ 97,00.</h2>
     <ul class="lista" style="text-align:left;max-width:460px;margin:24px auto">
       <li>8 aulas em vídeo</li>
       <li>Material de apoio em PDF (aulas 01 a 08)</li>
       <li>Exercício prático de cada aula</li>
       <li>Checklist dos exercícios (plano de ação)</li>
     </ul>
-    <p class="preco">R$ 197,00</p>
+    <p class="preco">R$ 97,00</p>
     <!-- TODO: se o checkout oferecer parcelamento, informar aqui após confirmação da Pietra. -->
     <p style="margin:26px 0 0"><a class="btn grande js-checkout" data-position="oferta" href="#oferta">Quero entrar no curso</a></p>
     <div class="selos"><span>Pagamento seguro pela Kiwify</span><span>Acesso pela plataforma Kiwify</span></div>
@@ -526,7 +526,7 @@ details .r{padding:0 0 22px;font-size:16px}
 </footer>
 
 <!-- Botão fixo (celular) -->
-<div class="fixo" id="fixo"><a class="btn js-checkout" data-position="fixo" href="#oferta">Quero entrar no curso · R$ 197,00</a></div>
+<div class="fixo" id="fixo"><a class="btn js-checkout" data-position="fixo" href="#oferta">Quero entrar no curso · R$ 97,00</a></div>
 
 <script>
 (function(){
@@ -552,8 +552,8 @@ details .r{padding:0 0 22px;font-size:16px}
     a.rel = 'noopener';
     a.addEventListener('click', function(){
       var pos = a.getAttribute('data-position') || '';
-      try{ if(window.fbq) fbq('track','InitiateCheckout',{value:197,currency:'BRL',content_name:'Descomplicando os Estudos para Concurso'}); }catch(e){}
-      try{ if(window.gtag) gtag('event','begin_checkout',{value:197,currency:'BRL',position:pos}); }catch(e){}
+      try{ if(window.fbq) fbq('track','InitiateCheckout',{value:97,currency:'BRL',content_name:'Descomplicando os Estudos para Concurso'}); }catch(e){}
+      try{ if(window.gtag) gtag('event','begin_checkout',{value:97,currency:'BRL',position:pos}); }catch(e){}
       try{ (window.dataLayer=window.dataLayer||[]).push({event:'InitiateCheckout',position:pos}); }catch(e){}
     });
   });
